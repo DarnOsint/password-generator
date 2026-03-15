@@ -1,0 +1,24 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --border: #334155; --blue: #3b82f6; --green: #10b981; --yellow: #eab308; --red: #ef4444; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.container { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 32px; width: 100%; max-width: 480px; }
+h1 { text-align: center; margin-bottom: 24px; font-size: 1.6rem; }
+.password-display { display: flex; align-items: center; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 8px; gap: 12px; }
+.password-display span { flex: 1; font-family: 'Courier New', monospace; font-size: 1.1rem; word-break: break-all; }
+.password-display button { background: none; border: none; font-size: 1.3rem; cursor: pointer; padding: 4px; }
+.strength-bar { height: 6px; background: var(--border); border-radius: 3px; margin-bottom: 6px; overflow: hidden; }
+.strength-fill { height: 100%; border-radius: 3px; transition: width 0.3s, background 0.3s; width: 0; }
+.strength-text { text-align: center; font-size: 0.8rem; color: var(--muted); margin-bottom: 20px; }
+.controls { margin-bottom: 20px; }
+.control-row { margin-bottom: 12px; }
+.control-row label { display: flex; align-items: center; gap: 8px; font-size: 0.95rem; cursor: pointer; }
+.control-row input[type="range"] { width: 100%; margin-top: 6px; accent-color: var(--blue); }
+.control-row input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--blue); }
+.btn-generate { width: 100%; padding: 14px; background: var(--blue); color: white; border: none; border-radius: 10px; font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+.btn-generate:hover { opacity: 0.9; }
+.history-section { margin-top: 24px; }
+.history-section h3 { font-size: 0.9rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+.clear-btn { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 0.8rem; }
+.clear-btn:hover { color: var(--red); }
+.history-item { display: flex; justify-content: space-between; align-items: center; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; margin-bottom: 6px; font-family: 'Courier New', monospace; font-size: 0.85rem; word-break: break-all; }
+.history-item button { background: none; border: none; cursor: pointer; font-size: 1rem; flex-shrink: 0; margin-left: 8px; }
